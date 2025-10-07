@@ -1,0 +1,22 @@
+VERCEL DEPLOYMENT STEPS:
+
+1. PUSH TO GITHUB
+   - Upload the "skywatch-sentinel-ai-main" folder contents to GitHub
+   
+2. GO TO VERCEL
+   - Visit: vercel.com
+   - Click "New Project"
+   
+3. IMPORT YOUR REPO
+   - Select your GitHub repository
+   
+4. VERCEL WILL AUTO-DETECT:
+   - Framework: Vite
+   - Build Command: npm run build
+   - Output Directory: dist
+   
+5. CLICK DEPLOY
+   - That's it!
+   
+YOUR APP WILL BE LIVE IN 1-2 MINUTES!
+
